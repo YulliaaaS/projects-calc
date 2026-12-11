@@ -88,11 +88,3 @@ Open your browser and navigate to `http://localhost:5000`
 
 ```
 
-Після збереження файла відправте оновлення на GitHub:
-
-```powershell
-git add README.md
-git commit -m "Fix markdown code block closing in README"
-git push origin main
-
-```
