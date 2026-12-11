@@ -85,6 +85,3 @@ Open your browser and navigate to `http://localhost:5000`
 
 * All SSH keys and sensitive variables (host IPs, usernames) are securely stored using **GitHub Actions Secrets**.
 * Port `5000` is exposed for user access, while internal microservice communication occurs within the internal container network.
-
-```
-
